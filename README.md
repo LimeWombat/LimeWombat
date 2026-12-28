@@ -15,6 +15,7 @@ I find and fix real, reproducible bugs in widely used open-source libraries, mos
 ## Open pull requests
 
 - **[denoland/deno #37460](https://github.com/denoland/deno/pull/37460)** — guard the 10-second desktop reveal fallback with the existing first-show atomic, so an already-revealed window isn't yanked back to the foreground.
+- **[scikit-learn/scikit-learn #35875](https://github.com/scikit-learn/scikit-learn/pull/35875)** — `LabelBinarizer.inverse_transform` no longer mutates its sparse input in place.
 
 ## Links
 
