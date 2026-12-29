@@ -14,7 +14,15 @@ I find and fix real, reproducible bugs in widely used open-source libraries, mos
 
 ## Open pull requests
 
-- **[denoland/deno #37460](https://github.com/denoland/deno/pull/37460)** — guard the 10-second desktop reveal fallback with the existing first-show atomic, so an already-revealed window isn't yanked back to the foreground.
+- **[anomalyco/opencode #76984](https://github.com/anomalyco/opencode/pull/76984)** — honor GitHub's moved-repository URL when inferring the push watch target.
+- **[Graphify-Labs/graphify #6411](https://github.com/Graphify-Labs/graphify/pull/6411)** — resolve Python calls through capitalized module aliases (`import m as M`).
+- **[denoland/deno #37460](https://github.com/denoland/deno/pull/37460)** — guard the 10-second desktop reveal fallback with the existing first-show atomic.
+- **[denoland/deno #37461](https://github.com/denoland/deno/pull/37461)** — emit `rejectionHandled` with the promise only, matching Node.js.
+- **[astral-sh/ruff #32341](https://github.com/astral-sh/ruff/pull/32341)** — ignore ordinary `#!` comments that are not leading shebangs (EXE001).
+- **[astral-sh/ruff #32342](https://github.com/astral-sh/ruff/pull/32342)** — mark the RUF055 fix unsafe for non-str/bytes targets.
+- **[astral-sh/ruff #32343](https://github.com/astral-sh/ruff/pull/32343)** — allow multi-line nix-shell shebangs (EXE005).
+- **[astral-sh/ruff #32344](https://github.com/astral-sh/ruff/pull/32344)** — ignore nested lambdas and only exempt owning Protocol classes (RUF066).
+- **[meilisearch/meilisearch #6817](https://github.com/meilisearch/meilisearch/pull/6817)** — report the correct line for unknown config fields.
 - **[scikit-learn/scikit-learn #35875](https://github.com/scikit-learn/scikit-learn/pull/35875)** — `LabelBinarizer.inverse_transform` no longer mutates its sparse input in place.
 
 ## Links
